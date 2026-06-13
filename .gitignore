@@ -1,0 +1,16 @@
+#arquivos compilado java
+*.clas
+
+#configurações do VScode
+.vscode/
+vscode/
+
+#logs
+*.log
+
+#arquivos temporarios
+*.temporarios
+
+#sistema operacional
+.DS_Store
+Thumbs.db
